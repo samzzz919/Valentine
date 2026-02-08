@@ -1,0 +1,63 @@
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+&lt;title&gt;Very Serious Question&lt;/title&gt;
+&lt;style&gt;
+body {
+text-align:center;
+font-family:Comic Sans MS, Arial;
+background-color:#ffebf0;
+height:100vh;
+overflow:hidden;
+}
+.flower {
+font-size: 80px;
+opacity: 0;
+transform: scale(0);
+transition: transform 0.6s ease-out, opacity 0.6s ease-out;
+margin-top: 20px;
+}
+.bloom {
+opacity: 1;
+transform: scale(1);
+}
+&lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;h1&gt;   ATTENTION   &lt;/h1&gt;
+&lt;h2&gt;This is a legally binding Valentine request&lt;/h2&gt;
+&lt;p style=&quot;font-size:18px;&quot;&gt;
+Dear Wife,&lt;br&gt;&lt;br&gt;
+After extensive research, deep emotional analysis,&lt;br&gt;
+and absolutely no doubt whatsoever…
+&lt;/p&gt;
+&lt;h2&gt;Will you be my Valentine?   &lt;/h2&gt;
+&lt;button onclick=&quot;yesClicked()&quot; style=&quot;font-size:18px;&quot;&gt;YES ❤️&lt;/button&gt;
+&lt;button id=&quot;noBtn&quot; onclick=&quot;noClicked()&quot; style=&quot;font-size:18px; position:absolute;&quot;&gt;NO
+  &lt;/button&gt;
+&lt;!-- Flower --&gt;
+&lt;div id=&quot;flower&quot; class=&quot;flower&quot;&gt;  &lt;/div&gt;
+
+&lt;script&gt;
+function yesClicked() {
+document.getElementById(&quot;flower&quot;).classList.add(&quot;bloom&quot;);
+alert(&quot;Correct answer    You win kisses, snacks, and eternal love ❤️&quot;);
+}
+function noClicked() {
+moveNoButton();
+}
+const noBtn = document.getElementById(&quot;noBtn&quot;);
+function moveNoButton() {
+const x = Math.random() * (window.innerWidth - noBtn.offsetWidth);
+const y = Math.random() * (window.innerHeight - noBtn.offsetHeight);
+noBtn.style.left = x + &quot;px&quot;;
+noBtn.style.top = y + &quot;px&quot;;
+}
+noBtn.addEventListener(&quot;mouseenter&quot;, moveNoButton);
+moveNoButton();
+&lt;/script&gt;
+&lt;p style=&quot;margin-top:40px; font-size:14px;&quot;&gt;
+*By clicking YES you agree to be my Valentine forever and ever. No refunds.*
+&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;
